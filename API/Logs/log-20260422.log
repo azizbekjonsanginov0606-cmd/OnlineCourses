@@ -1,0 +1,322 @@
+2026-04-22 12:32:07 [Error] An error occurred using the connection to database '""' on server '""'.
+2026-04-22 12:33:24 [Error] An error occurred using the connection to database '""' on server '""'.
+2026-04-22 12:34:03 [Error] An error occurred using the connection to database '""' on server '""'.
+2026-04-22 12:56:53 [Information] Executed DbCommand ("99"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT \"MigrationId\", \"ProductVersion\"
+FROM \"__EFMigrationsHistory\"
+ORDER BY \"MigrationId\";"
+2026-04-22 12:56:55 [Information] Executed DbCommand ("15"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT 1"
+2026-04-22 12:56:55 [Information] Executed DbCommand ("47"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""CREATE TABLE IF NOT EXISTS \"__EFMigrationsHistory\" (
+    \"MigrationId\" character varying(150) NOT NULL,
+    \"ProductVersion\" character varying(32) NOT NULL,
+    CONSTRAINT \"PK___EFMigrationsHistory\" PRIMARY KEY (\"MigrationId\")
+);"
+2026-04-22 12:56:55 [Information] Executed DbCommand ("1"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""LOCK TABLE \"__EFMigrationsHistory\" IN ACCESS EXCLUSIVE MODE"
+2026-04-22 12:56:55 [Information] Executed DbCommand ("1"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT \"MigrationId\", \"ProductVersion\"
+FROM \"__EFMigrationsHistory\"
+ORDER BY \"MigrationId\";"
+2026-04-22 12:56:55 [Information] No migrations were applied. The database is already up to date.
+2026-04-22 12:56:55 [Information] User profile is available. Using '"/home/hacker/.aspnet/DataProtection-Keys"' as key repository; keys will not be encrypted at rest.
+2026-04-22 12:56:57 [Information] Executed DbCommand ("95"ms) [Parameters=["@normalizedName='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"ConcurrencyStamp\", a.\"Name\", a.\"NormalizedName\"
+FROM \"AspNetRoles\" AS a
+WHERE a.\"NormalizedName\" = @normalizedName
+LIMIT 1"
+2026-04-22 12:56:57 [Information] Executed DbCommand ("1"ms) [Parameters=["@normalizedName='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"ConcurrencyStamp\", a.\"Name\", a.\"NormalizedName\"
+FROM \"AspNetRoles\" AS a
+WHERE a.\"NormalizedName\" = @normalizedName
+LIMIT 1"
+2026-04-22 12:56:57 [Information] Executed DbCommand ("48"ms) [Parameters=["@p0='?', @p1='?', @p2='?', @p3='?'"], CommandType='Text', CommandTimeout='30']"
+""INSERT INTO \"AspNetRoles\" (\"Id\", \"ConcurrencyStamp\", \"Name\", \"NormalizedName\")
+VALUES (@p0, @p1, @p2, @p3);"
+2026-04-22 12:56:57 [Information] Role '"Admin"' created
+2026-04-22 12:56:57 [Information] Executed DbCommand ("1"ms) [Parameters=["@normalizedName='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"ConcurrencyStamp\", a.\"Name\", a.\"NormalizedName\"
+FROM \"AspNetRoles\" AS a
+WHERE a.\"NormalizedName\" = @normalizedName
+LIMIT 1"
+2026-04-22 12:56:57 [Information] Executed DbCommand ("1"ms) [Parameters=["@normalizedName='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"ConcurrencyStamp\", a.\"Name\", a.\"NormalizedName\"
+FROM \"AspNetRoles\" AS a
+WHERE a.\"NormalizedName\" = @normalizedName
+LIMIT 1"
+2026-04-22 12:56:57 [Information] Executed DbCommand ("25"ms) [Parameters=["@p0='?', @p1='?', @p2='?', @p3='?'"], CommandType='Text', CommandTimeout='30']"
+""INSERT INTO \"AspNetRoles\" (\"Id\", \"ConcurrencyStamp\", \"Name\", \"NormalizedName\")
+VALUES (@p0, @p1, @p2, @p3);"
+2026-04-22 12:56:57 [Information] Role '"Instructor"' created
+2026-04-22 12:56:57 [Information] Executed DbCommand ("5"ms) [Parameters=["@normalizedName='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"ConcurrencyStamp\", a.\"Name\", a.\"NormalizedName\"
+FROM \"AspNetRoles\" AS a
+WHERE a.\"NormalizedName\" = @normalizedName
+LIMIT 1"
+2026-04-22 12:56:57 [Information] Executed DbCommand ("4"ms) [Parameters=["@normalizedName='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"ConcurrencyStamp\", a.\"Name\", a.\"NormalizedName\"
+FROM \"AspNetRoles\" AS a
+WHERE a.\"NormalizedName\" = @normalizedName
+LIMIT 1"
+2026-04-22 12:56:57 [Information] Executed DbCommand ("13"ms) [Parameters=["@p0='?', @p1='?', @p2='?', @p3='?'"], CommandType='Text', CommandTimeout='30']"
+""INSERT INTO \"AspNetRoles\" (\"Id\", \"ConcurrencyStamp\", \"Name\", \"NormalizedName\")
+VALUES (@p0, @p1, @p2, @p3);"
+2026-04-22 12:56:57 [Information] Role '"Student"' created
+2026-04-22 12:56:58 [Information] Executed DbCommand ("21"ms) [Parameters=["@normalizedEmail='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"AccessFailedCount\", a.\"ConcurrencyStamp\", a.\"CreatedAt\", a.\"Email\", a.\"EmailConfirmed\", a.\"FullName\", a.\"LockoutEnabled\", a.\"LockoutEnd\", a.\"NormalizedEmail\", a.\"NormalizedUserName\", a.\"PasswordHash\", a.\"PhoneNumber\", a.\"PhoneNumberConfirmed\", a.\"SecurityStamp\", a.\"TwoFactorEnabled\", a.\"UserName\"
+FROM \"AspNetUsers\" AS a
+WHERE a.\"NormalizedEmail\" = @normalizedEmail
+LIMIT 2"
+2026-04-22 12:56:58 [Information] Executed DbCommand ("2"ms) [Parameters=["@normalizedUserName='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"AccessFailedCount\", a.\"ConcurrencyStamp\", a.\"CreatedAt\", a.\"Email\", a.\"EmailConfirmed\", a.\"FullName\", a.\"LockoutEnabled\", a.\"LockoutEnd\", a.\"NormalizedEmail\", a.\"NormalizedUserName\", a.\"PasswordHash\", a.\"PhoneNumber\", a.\"PhoneNumberConfirmed\", a.\"SecurityStamp\", a.\"TwoFactorEnabled\", a.\"UserName\"
+FROM \"AspNetUsers\" AS a
+WHERE a.\"NormalizedUserName\" = @normalizedUserName
+LIMIT 1"
+2026-04-22 12:56:58 [Information] Executed DbCommand ("1"ms) [Parameters=["@normalizedEmail='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"AccessFailedCount\", a.\"ConcurrencyStamp\", a.\"CreatedAt\", a.\"Email\", a.\"EmailConfirmed\", a.\"FullName\", a.\"LockoutEnabled\", a.\"LockoutEnd\", a.\"NormalizedEmail\", a.\"NormalizedUserName\", a.\"PasswordHash\", a.\"PhoneNumber\", a.\"PhoneNumberConfirmed\", a.\"SecurityStamp\", a.\"TwoFactorEnabled\", a.\"UserName\"
+FROM \"AspNetUsers\" AS a
+WHERE a.\"NormalizedEmail\" = @normalizedEmail
+LIMIT 2"
+2026-04-22 12:56:58 [Information] Executed DbCommand ("158"ms) [Parameters=["@p0='?', @p1='?' (DbType = Int32), @p2='?', @p3='?' (DbType = DateTime), @p4='?', @p5='?' (DbType = Boolean), @p6='?', @p7='?' (DbType = Boolean), @p8='?' (DbType = DateTime), @p9='?', @p10='?', @p11='?', @p12='?', @p13='?' (DbType = Boolean), @p14='?', @p15='?' (DbType = Boolean), @p16='?'"], CommandType='Text', CommandTimeout='30']"
+""INSERT INTO \"AspNetUsers\" (\"Id\", \"AccessFailedCount\", \"ConcurrencyStamp\", \"CreatedAt\", \"Email\", \"EmailConfirmed\", \"FullName\", \"LockoutEnabled\", \"LockoutEnd\", \"NormalizedEmail\", \"NormalizedUserName\", \"PasswordHash\", \"PhoneNumber\", \"PhoneNumberConfirmed\", \"SecurityStamp\", \"TwoFactorEnabled\", \"UserName\")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16);"
+2026-04-22 12:56:58 [Information] Executed DbCommand ("1"ms) [Parameters=["@normalizedRoleName='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"ConcurrencyStamp\", a.\"Name\", a.\"NormalizedName\"
+FROM \"AspNetRoles\" AS a
+WHERE a.\"NormalizedName\" = @normalizedRoleName
+LIMIT 2"
+2026-04-22 12:56:59 [Information] Executed DbCommand ("40"ms) [Parameters=["@p='?', @p1='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"UserId\", a.\"RoleId\"
+FROM \"AspNetUserRoles\" AS a
+WHERE a.\"UserId\" = @p AND a.\"RoleId\" = @p1
+LIMIT 1"
+2026-04-22 12:56:59 [Information] Executed DbCommand ("5"ms) [Parameters=["@normalizedRoleName='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"ConcurrencyStamp\", a.\"Name\", a.\"NormalizedName\"
+FROM \"AspNetRoles\" AS a
+WHERE a.\"NormalizedName\" = @normalizedRoleName
+LIMIT 2"
+2026-04-22 12:56:59 [Information] Executed DbCommand ("2"ms) [Parameters=["@normalizedUserName='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"AccessFailedCount\", a.\"ConcurrencyStamp\", a.\"CreatedAt\", a.\"Email\", a.\"EmailConfirmed\", a.\"FullName\", a.\"LockoutEnabled\", a.\"LockoutEnd\", a.\"NormalizedEmail\", a.\"NormalizedUserName\", a.\"PasswordHash\", a.\"PhoneNumber\", a.\"PhoneNumberConfirmed\", a.\"SecurityStamp\", a.\"TwoFactorEnabled\", a.\"UserName\"
+FROM \"AspNetUsers\" AS a
+WHERE a.\"NormalizedUserName\" = @normalizedUserName
+LIMIT 1"
+2026-04-22 12:56:59 [Information] Executed DbCommand ("6"ms) [Parameters=["@normalizedEmail='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"AccessFailedCount\", a.\"ConcurrencyStamp\", a.\"CreatedAt\", a.\"Email\", a.\"EmailConfirmed\", a.\"FullName\", a.\"LockoutEnabled\", a.\"LockoutEnd\", a.\"NormalizedEmail\", a.\"NormalizedUserName\", a.\"PasswordHash\", a.\"PhoneNumber\", a.\"PhoneNumberConfirmed\", a.\"SecurityStamp\", a.\"TwoFactorEnabled\", a.\"UserName\"
+FROM \"AspNetUsers\" AS a
+WHERE a.\"NormalizedEmail\" = @normalizedEmail
+LIMIT 2"
+2026-04-22 12:56:59 [Information] Executed DbCommand ("48"ms) [Parameters=["@p0='?', @p1='?', @p18='?', @p2='?' (DbType = Int32), @p3='?', @p19='?', @p4='?' (DbType = DateTime), @p5='?', @p6='?' (DbType = Boolean), @p7='?', @p8='?' (DbType = Boolean), @p9='?' (DbType = DateTime), @p10='?', @p11='?', @p12='?', @p13='?', @p14='?' (DbType = Boolean), @p15='?', @p16='?' (DbType = Boolean), @p17='?'"], CommandType='Text', CommandTimeout='30']"
+""INSERT INTO \"AspNetUserRoles\" (\"RoleId\", \"UserId\")
+VALUES (@p0, @p1);
+UPDATE \"AspNetUsers\" SET \"AccessFailedCount\" = @p2, \"ConcurrencyStamp\" = @p3, \"CreatedAt\" = @p4, \"Email\" = @p5, \"EmailConfirmed\" = @p6, \"FullName\" = @p7, \"LockoutEnabled\" = @p8, \"LockoutEnd\" = @p9, \"NormalizedEmail\" = @p10, \"NormalizedUserName\" = @p11, \"PasswordHash\" = @p12, \"PhoneNumber\" = @p13, \"PhoneNumberConfirmed\" = @p14, \"SecurityStamp\" = @p15, \"TwoFactorEnabled\" = @p16, \"UserName\" = @p17
+WHERE \"Id\" = @p18 AND \"ConcurrencyStamp\" = @p19;"
+2026-04-22 12:56:59 [Information] Default admin user created: "admin@courses.com"
+2026-04-22 12:56:59 [Information] Executed DbCommand ("9"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT EXISTS (
+    SELECT 1
+    FROM \"Categories\" AS c)"
+2026-04-22 12:57:00 [Information] Executed DbCommand ("93"ms) [Parameters=["@p0='?' (DbType = Guid), @p1='?', @p2='?', @p3='?' (DbType = Guid), @p4='?', @p5='?', @p6='?' (DbType = Guid), @p7='?', @p8='?', @p9='?' (DbType = Guid), @p10='?', @p11='?', @p12='?' (DbType = Guid), @p13='?', @p14='?'"], CommandType='Text', CommandTimeout='30']"
+""INSERT INTO \"Categories\" (\"Id\", \"Description\", \"Name\")
+VALUES (@p0, @p1, @p2);
+INSERT INTO \"Categories\" (\"Id\", \"Description\", \"Name\")
+VALUES (@p3, @p4, @p5);
+INSERT INTO \"Categories\" (\"Id\", \"Description\", \"Name\")
+VALUES (@p6, @p7, @p8);
+INSERT INTO \"Categories\" (\"Id\", \"Description\", \"Name\")
+VALUES (@p9, @p10, @p11);
+INSERT INTO \"Categories\" (\"Id\", \"Description\", \"Name\")
+VALUES (@p12, @p13, @p14);"
+2026-04-22 12:57:00 [Information] 5 seed categories added
+2026-04-22 12:57:00 [Warning] The WebRootPath was not found: "/home/hacker/C##/kurci_C#.Net_WEB/OnlineCourses/API/wwwroot". Static files may be unavailable.
+2026-04-22 12:57:00 [Information] Now listening on: "http://localhost:5045"
+2026-04-22 12:57:00 [Information] Application started. Press Ctrl+C to shut down.
+2026-04-22 12:57:00 [Information] Hosting environment: "Development"
+2026-04-22 12:57:00 [Information] Content root path: "/home/hacker/C##/kurci_C#.Net_WEB/OnlineCourses/API"
+2026-04-22 12:57:18 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5045""""/""" - null null
+2026-04-22 12:57:18 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5045""""/""" - 301 0 null 157.2238ms
+2026-04-22 12:57:18 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5045""""/index.html""" - null null
+2026-04-22 12:57:19 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5045""""/index.html""" - 200 null "text/html;charset=utf-8" 231.4669ms
+2026-04-22 12:57:19 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5045""""/index.css""" - null null
+2026-04-22 12:57:19 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5045""""/swagger-ui.css""" - null null
+2026-04-22 12:57:19 [Information] Sending file. Request path: '"/index.css"'. Physical path: '"N/A"'
+2026-04-22 12:57:19 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5045""""/index.css""" - 200 202 "text/css" 120.0351ms
+2026-04-22 12:57:19 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5045""""/swagger-ui-bundle.js""" - null null
+2026-04-22 12:57:19 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5045""""/swagger-ui-standalone-preset.js""" - null null
+2026-04-22 12:57:19 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5045""""/index.js""" - null null
+2026-04-22 12:57:19 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5045""""/index.js""" - 200 null "application/javascript;charset=utf-8" 3.4147ms
+2026-04-22 12:57:19 [Information] Sending file. Request path: '"/swagger-ui.css"'. Physical path: '"N/A"'
+2026-04-22 12:57:19 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5045""""/swagger-ui.css""" - 200 152035 "text/css" 316.422ms
+2026-04-22 12:57:19 [Information] Sending file. Request path: '"/swagger-ui-standalone-preset.js"'. Physical path: '"N/A"'
+2026-04-22 12:57:19 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5045""""/swagger-ui-standalone-preset.js""" - 200 230007 "text/javascript" 160.2611ms
+2026-04-22 12:57:19 [Information] Sending file. Request path: '"/swagger-ui-bundle.js"'. Physical path: '"N/A"'
+2026-04-22 12:57:19 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5045""""/swagger-ui-bundle.js""" - 200 1426050 "text/javascript" 420.8707ms
+2026-04-22 12:57:21 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5045""""/swagger/v1/swagger.json""" - null null
+2026-04-22 12:57:21 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5045""""/favicon-32x32.png""" - null null
+2026-04-22 12:57:21 [Information] Sending file. Request path: '"/favicon-32x32.png"'. Physical path: '"N/A"'
+2026-04-22 12:57:21 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5045""""/favicon-32x32.png""" - 200 628 "image/png" 4.8848ms
+2026-04-22 12:57:21 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5045""""/swagger/v1/swagger.json""" - 200 null "application/json;charset=utf-8" 684.5901ms
+2026-04-22 13:03:40 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5045""""/api/auth/register""" - "application/json" 128
+2026-04-22 13:03:40 [Warning] Failed to determine the https port for redirect.
+2026-04-22 13:03:40 [Information] CORS policy execution failed.
+2026-04-22 13:03:40 [Information] Request origin "http://localhost:5045" does not have permission to access the resource.
+2026-04-22 13:03:40 [Information] Executing endpoint '"OnlineCourses.WebApi.Controllers.AuthController.Register (API)"'
+2026-04-22 13:03:40 [Information] Route matched with "{action = \"Register\", controller = \"Auth\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(OnlineCourses.Application.DTOs.AuthDTOs.RegisterDto)" on controller "OnlineCourses.WebApi.Controllers.AuthController" ("API").
+2026-04-22 13:03:40 [Information] Executing "BadRequestObjectResult", writing value of type '"<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2026-04-22 13:03:40 [Information] Executed action "OnlineCourses.WebApi.Controllers.AuthController.Register (API)" in 178.9614ms
+2026-04-22 13:03:40 [Information] Executed endpoint '"OnlineCourses.WebApi.Controllers.AuthController.Register (API)"'
+2026-04-22 13:03:40 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5045""""/api/auth/register""" - 400 null "application/json; charset=utf-8" 507.53ms
+2026-04-22 13:03:55 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5045""""/api/auth/register""" - "application/json" 128
+2026-04-22 13:03:55 [Information] CORS policy execution failed.
+2026-04-22 13:03:55 [Information] Request origin "http://localhost:5045" does not have permission to access the resource.
+2026-04-22 13:03:55 [Information] Executing endpoint '"OnlineCourses.WebApi.Controllers.AuthController.Register (API)"'
+2026-04-22 13:03:55 [Information] Route matched with "{action = \"Register\", controller = \"Auth\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(OnlineCourses.Application.DTOs.AuthDTOs.RegisterDto)" on controller "OnlineCourses.WebApi.Controllers.AuthController" ("API").
+2026-04-22 13:03:55 [Information] Executed DbCommand ("3"ms) [Parameters=["@normalizedEmail='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"AccessFailedCount\", a.\"ConcurrencyStamp\", a.\"CreatedAt\", a.\"Email\", a.\"EmailConfirmed\", a.\"FullName\", a.\"LockoutEnabled\", a.\"LockoutEnd\", a.\"NormalizedEmail\", a.\"NormalizedUserName\", a.\"PasswordHash\", a.\"PhoneNumber\", a.\"PhoneNumberConfirmed\", a.\"SecurityStamp\", a.\"TwoFactorEnabled\", a.\"UserName\"
+FROM \"AspNetUsers\" AS a
+WHERE a.\"NormalizedEmail\" = @normalizedEmail
+LIMIT 2"
+2026-04-22 13:03:55 [Warning] Registration failed for "azizbekjonsanginov0606@gmail.com": "Passwords must have at least one non alphanumeric character., Passwords must have at least one uppercase ('A'-'Z')."
+2026-04-22 13:03:55 [Information] Executing "BadRequestObjectResult", writing value of type '"<>f__AnonymousType1`1[[System.Collections.Generic.IEnumerable`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2026-04-22 13:03:55 [Information] Executed action "OnlineCourses.WebApi.Controllers.AuthController.Register (API)" in 547.4142ms
+2026-04-22 13:03:55 [Information] Executed endpoint '"OnlineCourses.WebApi.Controllers.AuthController.Register (API)"'
+2026-04-22 13:03:55 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5045""""/api/auth/register""" - 400 null "application/json; charset=utf-8" 591.5853ms
+2026-04-22 13:04:13 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5045""""/api/auth/register""" - "application/json" 129
+2026-04-22 13:04:13 [Information] CORS policy execution failed.
+2026-04-22 13:04:13 [Information] Request origin "http://localhost:5045" does not have permission to access the resource.
+2026-04-22 13:04:13 [Information] Executing endpoint '"OnlineCourses.WebApi.Controllers.AuthController.Register (API)"'
+2026-04-22 13:04:13 [Information] Route matched with "{action = \"Register\", controller = \"Auth\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(OnlineCourses.Application.DTOs.AuthDTOs.RegisterDto)" on controller "OnlineCourses.WebApi.Controllers.AuthController" ("API").
+2026-04-22 13:04:14 [Information] Executed DbCommand ("1"ms) [Parameters=["@normalizedEmail='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"AccessFailedCount\", a.\"ConcurrencyStamp\", a.\"CreatedAt\", a.\"Email\", a.\"EmailConfirmed\", a.\"FullName\", a.\"LockoutEnabled\", a.\"LockoutEnd\", a.\"NormalizedEmail\", a.\"NormalizedUserName\", a.\"PasswordHash\", a.\"PhoneNumber\", a.\"PhoneNumberConfirmed\", a.\"SecurityStamp\", a.\"TwoFactorEnabled\", a.\"UserName\"
+FROM \"AspNetUsers\" AS a
+WHERE a.\"NormalizedEmail\" = @normalizedEmail
+LIMIT 2"
+2026-04-22 13:04:14 [Warning] Registration failed for "azizbekjonsanginov0606@gmail.com": "Passwords must have at least one non alphanumeric character."
+2026-04-22 13:04:14 [Information] Executing "BadRequestObjectResult", writing value of type '"<>f__AnonymousType1`1[[System.Collections.Generic.IEnumerable`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2026-04-22 13:04:14 [Information] Executed action "OnlineCourses.WebApi.Controllers.AuthController.Register (API)" in 469.3657ms
+2026-04-22 13:04:14 [Information] Executed endpoint '"OnlineCourses.WebApi.Controllers.AuthController.Register (API)"'
+2026-04-22 13:04:14 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5045""""/api/auth/register""" - 400 null "application/json; charset=utf-8" 500.5477ms
+2026-04-22 13:05:00 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5045""""/api/auth/register""" - "application/json" 130
+2026-04-22 13:05:00 [Information] CORS policy execution failed.
+2026-04-22 13:05:00 [Information] Request origin "http://localhost:5045" does not have permission to access the resource.
+2026-04-22 13:05:00 [Information] Executing endpoint '"OnlineCourses.WebApi.Controllers.AuthController.Register (API)"'
+2026-04-22 13:05:00 [Information] Route matched with "{action = \"Register\", controller = \"Auth\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(OnlineCourses.Application.DTOs.AuthDTOs.RegisterDto)" on controller "OnlineCourses.WebApi.Controllers.AuthController" ("API").
+2026-04-22 13:05:00 [Information] Executed DbCommand ("10"ms) [Parameters=["@normalizedEmail='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"AccessFailedCount\", a.\"ConcurrencyStamp\", a.\"CreatedAt\", a.\"Email\", a.\"EmailConfirmed\", a.\"FullName\", a.\"LockoutEnabled\", a.\"LockoutEnd\", a.\"NormalizedEmail\", a.\"NormalizedUserName\", a.\"PasswordHash\", a.\"PhoneNumber\", a.\"PhoneNumberConfirmed\", a.\"SecurityStamp\", a.\"TwoFactorEnabled\", a.\"UserName\"
+FROM \"AspNetUsers\" AS a
+WHERE a.\"NormalizedEmail\" = @normalizedEmail
+LIMIT 2"
+2026-04-22 13:05:01 [Information] Executed DbCommand ("3"ms) [Parameters=["@normalizedUserName='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"AccessFailedCount\", a.\"ConcurrencyStamp\", a.\"CreatedAt\", a.\"Email\", a.\"EmailConfirmed\", a.\"FullName\", a.\"LockoutEnabled\", a.\"LockoutEnd\", a.\"NormalizedEmail\", a.\"NormalizedUserName\", a.\"PasswordHash\", a.\"PhoneNumber\", a.\"PhoneNumberConfirmed\", a.\"SecurityStamp\", a.\"TwoFactorEnabled\", a.\"UserName\"
+FROM \"AspNetUsers\" AS a
+WHERE a.\"NormalizedUserName\" = @normalizedUserName
+LIMIT 1"
+2026-04-22 13:05:01 [Information] Executed DbCommand ("3"ms) [Parameters=["@normalizedEmail='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"AccessFailedCount\", a.\"ConcurrencyStamp\", a.\"CreatedAt\", a.\"Email\", a.\"EmailConfirmed\", a.\"FullName\", a.\"LockoutEnabled\", a.\"LockoutEnd\", a.\"NormalizedEmail\", a.\"NormalizedUserName\", a.\"PasswordHash\", a.\"PhoneNumber\", a.\"PhoneNumberConfirmed\", a.\"SecurityStamp\", a.\"TwoFactorEnabled\", a.\"UserName\"
+FROM \"AspNetUsers\" AS a
+WHERE a.\"NormalizedEmail\" = @normalizedEmail
+LIMIT 2"
+2026-04-22 13:05:01 [Information] Executed DbCommand ("39"ms) [Parameters=["@p0='?', @p1='?' (DbType = Int32), @p2='?', @p3='?' (DbType = DateTime), @p4='?', @p5='?' (DbType = Boolean), @p6='?', @p7='?' (DbType = Boolean), @p8='?' (DbType = DateTime), @p9='?', @p10='?', @p11='?', @p12='?', @p13='?' (DbType = Boolean), @p14='?', @p15='?' (DbType = Boolean), @p16='?'"], CommandType='Text', CommandTimeout='30']"
+""INSERT INTO \"AspNetUsers\" (\"Id\", \"AccessFailedCount\", \"ConcurrencyStamp\", \"CreatedAt\", \"Email\", \"EmailConfirmed\", \"FullName\", \"LockoutEnabled\", \"LockoutEnd\", \"NormalizedEmail\", \"NormalizedUserName\", \"PasswordHash\", \"PhoneNumber\", \"PhoneNumberConfirmed\", \"SecurityStamp\", \"TwoFactorEnabled\", \"UserName\")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16);"
+2026-04-22 13:05:01 [Information] Executed DbCommand ("6"ms) [Parameters=["@normalizedRoleName='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"ConcurrencyStamp\", a.\"Name\", a.\"NormalizedName\"
+FROM \"AspNetRoles\" AS a
+WHERE a.\"NormalizedName\" = @normalizedRoleName
+LIMIT 2"
+2026-04-22 13:05:01 [Information] Executed DbCommand ("2"ms) [Parameters=["@p='?', @p1='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"UserId\", a.\"RoleId\"
+FROM \"AspNetUserRoles\" AS a
+WHERE a.\"UserId\" = @p AND a.\"RoleId\" = @p1
+LIMIT 1"
+2026-04-22 13:05:01 [Information] Executed DbCommand ("3"ms) [Parameters=["@normalizedRoleName='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"ConcurrencyStamp\", a.\"Name\", a.\"NormalizedName\"
+FROM \"AspNetRoles\" AS a
+WHERE a.\"NormalizedName\" = @normalizedRoleName
+LIMIT 2"
+2026-04-22 13:05:01 [Information] Executed DbCommand ("1"ms) [Parameters=["@normalizedUserName='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"AccessFailedCount\", a.\"ConcurrencyStamp\", a.\"CreatedAt\", a.\"Email\", a.\"EmailConfirmed\", a.\"FullName\", a.\"LockoutEnabled\", a.\"LockoutEnd\", a.\"NormalizedEmail\", a.\"NormalizedUserName\", a.\"PasswordHash\", a.\"PhoneNumber\", a.\"PhoneNumberConfirmed\", a.\"SecurityStamp\", a.\"TwoFactorEnabled\", a.\"UserName\"
+FROM \"AspNetUsers\" AS a
+WHERE a.\"NormalizedUserName\" = @normalizedUserName
+LIMIT 1"
+2026-04-22 13:05:01 [Information] Executed DbCommand ("2"ms) [Parameters=["@normalizedEmail='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"AccessFailedCount\", a.\"ConcurrencyStamp\", a.\"CreatedAt\", a.\"Email\", a.\"EmailConfirmed\", a.\"FullName\", a.\"LockoutEnabled\", a.\"LockoutEnd\", a.\"NormalizedEmail\", a.\"NormalizedUserName\", a.\"PasswordHash\", a.\"PhoneNumber\", a.\"PhoneNumberConfirmed\", a.\"SecurityStamp\", a.\"TwoFactorEnabled\", a.\"UserName\"
+FROM \"AspNetUsers\" AS a
+WHERE a.\"NormalizedEmail\" = @normalizedEmail
+LIMIT 2"
+2026-04-22 13:05:01 [Information] Executed DbCommand ("5"ms) [Parameters=["@p0='?', @p1='?', @p18='?', @p2='?' (DbType = Int32), @p3='?', @p19='?', @p4='?' (DbType = DateTime), @p5='?', @p6='?' (DbType = Boolean), @p7='?', @p8='?' (DbType = Boolean), @p9='?' (DbType = DateTime), @p10='?', @p11='?', @p12='?', @p13='?', @p14='?' (DbType = Boolean), @p15='?', @p16='?' (DbType = Boolean), @p17='?'"], CommandType='Text', CommandTimeout='30']"
+""INSERT INTO \"AspNetUserRoles\" (\"RoleId\", \"UserId\")
+VALUES (@p0, @p1);
+UPDATE \"AspNetUsers\" SET \"AccessFailedCount\" = @p2, \"ConcurrencyStamp\" = @p3, \"CreatedAt\" = @p4, \"Email\" = @p5, \"EmailConfirmed\" = @p6, \"FullName\" = @p7, \"LockoutEnabled\" = @p8, \"LockoutEnd\" = @p9, \"NormalizedEmail\" = @p10, \"NormalizedUserName\" = @p11, \"PasswordHash\" = @p12, \"PhoneNumber\" = @p13, \"PhoneNumberConfirmed\" = @p14, \"SecurityStamp\" = @p15, \"TwoFactorEnabled\" = @p16, \"UserName\" = @p17
+WHERE \"Id\" = @p18 AND \"ConcurrencyStamp\" = @p19;"
+2026-04-22 13:05:01 [Information] User registered: "azizbekjonsanginov0606@gmail.com" as "Student"
+2026-04-22 13:05:01 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2026-04-22 13:05:01 [Information] Executed action "OnlineCourses.WebApi.Controllers.AuthController.Register (API)" in 489.0834ms
+2026-04-22 13:05:01 [Information] Executed endpoint '"OnlineCourses.WebApi.Controllers.AuthController.Register (API)"'
+2026-04-22 13:05:01 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5045""""/api/auth/register""" - 200 null "application/json; charset=utf-8" 505.4432ms
+2026-04-22 13:06:09 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5045""""/api/auth/login""" - "application/json" 76
+2026-04-22 13:06:09 [Information] CORS policy execution failed.
+2026-04-22 13:06:09 [Information] Request origin "http://localhost:5045" does not have permission to access the resource.
+2026-04-22 13:06:09 [Information] Executing endpoint '"OnlineCourses.WebApi.Controllers.AuthController.Login (API)"'
+2026-04-22 13:06:09 [Information] Route matched with "{action = \"Login\", controller = \"Auth\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(OnlineCourses.Application.DTOs.AuthDTOs.LoginDto)" on controller "OnlineCourses.WebApi.Controllers.AuthController" ("API").
+2026-04-22 13:06:09 [Information] Executed DbCommand ("2"ms) [Parameters=["@normalizedEmail='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"AccessFailedCount\", a.\"ConcurrencyStamp\", a.\"CreatedAt\", a.\"Email\", a.\"EmailConfirmed\", a.\"FullName\", a.\"LockoutEnabled\", a.\"LockoutEnd\", a.\"NormalizedEmail\", a.\"NormalizedUserName\", a.\"PasswordHash\", a.\"PhoneNumber\", a.\"PhoneNumberConfirmed\", a.\"SecurityStamp\", a.\"TwoFactorEnabled\", a.\"UserName\"
+FROM \"AspNetUsers\" AS a
+WHERE a.\"NormalizedEmail\" = @normalizedEmail
+LIMIT 2"
+2026-04-22 13:06:09 [Information] Executed DbCommand ("1"ms) [Parameters=["@userId='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a0.\"Name\"
+FROM \"AspNetUserRoles\" AS a
+INNER JOIN \"AspNetRoles\" AS a0 ON a.\"RoleId\" = a0.\"Id\"
+WHERE a.\"UserId\" = @userId"
+2026-04-22 13:06:09 [Information] User logged in: "azizbekjonsanginov0606@gmail.com"
+2026-04-22 13:06:09 [Information] Executing "OkObjectResult", writing value of type '"OnlineCourses.Application.DTOs.AuthDTOs.AuthResponseDto"'.
+2026-04-22 13:06:09 [Information] Executed action "OnlineCourses.WebApi.Controllers.AuthController.Login (API)" in 546.9517ms
+2026-04-22 13:06:09 [Information] Executed endpoint '"OnlineCourses.WebApi.Controllers.AuthController.Login (API)"'
+2026-04-22 13:06:09 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5045""""/api/auth/login""" - 200 null "application/json; charset=utf-8" 582.4441ms
+2026-04-22 13:06:28 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5045""""/api/auth/me""" - null null
+2026-04-22 13:06:28 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2026-04-22 13:06:28 [Information] AuthenticationScheme: "Bearer" was challenged.
+2026-04-22 13:06:28 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5045""""/api/auth/me""" - 401 0 null 29.8634ms
+2026-04-22 13:07:04 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5045""""/api/auth/me""" - null null
+2026-04-22 13:07:04 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2026-04-22 13:07:04 [Information] AuthenticationScheme: "Bearer" was challenged.
+2026-04-22 13:07:04 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5045""""/api/auth/me""" - 401 0 null 19.2135ms
+2026-04-22 13:08:12 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5045""""/api/auth/me""" - null null
+2026-04-22 13:08:12 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2026-04-22 13:08:12 [Information] AuthenticationScheme: "Bearer" was challenged.
+2026-04-22 13:08:12 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5045""""/api/auth/me""" - 401 0 null 13.4344ms
+2026-04-22 13:10:02 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5045""""/api/auth/me""" - null null
+2026-04-22 13:10:02 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2026-04-22 13:10:02 [Information] AuthenticationScheme: "Bearer" was challenged.
+2026-04-22 13:10:02 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5045""""/api/auth/me""" - 401 0 null 19.7643ms
+2026-04-22 13:10:32 [Information] Request starting "HTTP/1.1" "POST" "http"://"localhost:5045""""/api/auth/login""" - "application/json" 76
+2026-04-22 13:10:32 [Information] CORS policy execution failed.
+2026-04-22 13:10:32 [Information] Request origin "http://localhost:5045" does not have permission to access the resource.
+2026-04-22 13:10:32 [Information] Executing endpoint '"OnlineCourses.WebApi.Controllers.AuthController.Login (API)"'
+2026-04-22 13:10:32 [Information] Route matched with "{action = \"Login\", controller = \"Auth\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(OnlineCourses.Application.DTOs.AuthDTOs.LoginDto)" on controller "OnlineCourses.WebApi.Controllers.AuthController" ("API").
+2026-04-22 13:10:33 [Information] Executed DbCommand ("4"ms) [Parameters=["@normalizedEmail='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a.\"Id\", a.\"AccessFailedCount\", a.\"ConcurrencyStamp\", a.\"CreatedAt\", a.\"Email\", a.\"EmailConfirmed\", a.\"FullName\", a.\"LockoutEnabled\", a.\"LockoutEnd\", a.\"NormalizedEmail\", a.\"NormalizedUserName\", a.\"PasswordHash\", a.\"PhoneNumber\", a.\"PhoneNumberConfirmed\", a.\"SecurityStamp\", a.\"TwoFactorEnabled\", a.\"UserName\"
+FROM \"AspNetUsers\" AS a
+WHERE a.\"NormalizedEmail\" = @normalizedEmail
+LIMIT 2"
+2026-04-22 13:10:33 [Information] Executed DbCommand ("2"ms) [Parameters=["@userId='?'"], CommandType='Text', CommandTimeout='30']"
+""SELECT a0.\"Name\"
+FROM \"AspNetUserRoles\" AS a
+INNER JOIN \"AspNetRoles\" AS a0 ON a.\"RoleId\" = a0.\"Id\"
+WHERE a.\"UserId\" = @userId"
+2026-04-22 13:10:33 [Information] User logged in: "azizbekjonsanginov0606@gmail.com"
+2026-04-22 13:10:33 [Information] Executing "OkObjectResult", writing value of type '"OnlineCourses.Application.DTOs.AuthDTOs.AuthResponseDto"'.
+2026-04-22 13:10:33 [Information] Executed action "OnlineCourses.WebApi.Controllers.AuthController.Login (API)" in 1311.4139ms
+2026-04-22 13:10:33 [Information] Executed endpoint '"OnlineCourses.WebApi.Controllers.AuthController.Login (API)"'
+2026-04-22 13:10:33 [Information] Request finished "HTTP/1.1" "POST" "http"://"localhost:5045""""/api/auth/login""" - 200 null "application/json; charset=utf-8" 1320.7278ms
+2026-04-22 13:10:55 [Information] Request starting "HTTP/1.1" "GET" "http"://"localhost:5045""""/api/auth/me""" - null null
+2026-04-22 13:10:55 [Information] Authorization failed. "These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user."
+2026-04-22 13:10:55 [Information] AuthenticationScheme: "Bearer" was challenged.
+2026-04-22 13:10:55 [Information] Request finished "HTTP/1.1" "GET" "http"://"localhost:5045""""/api/auth/me""" - 401 0 null 9.2118ms
+2026-04-22 13:29:16 [Information] Application is shutting down...
